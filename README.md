@@ -20,6 +20,3 @@ Actúas como analista de datos, con el objetivo de descubrir patrones, factores 
 - Jupyter Notebook  
 - GitHub para control de versiones y documentación  
 
-## 📄 Licencia  
-Este proyecto está bajo la licencia [MIT](LICENSE).  
-Ver el archivo `LICENSE` para más detalles.  
